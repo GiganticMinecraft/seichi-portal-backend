@@ -102,7 +102,7 @@ jobs:
       # actions-rs/cargo (アーカイブ済み + 廃止された Node ランタイム) の use-cross 相当を直接実行する。
       # cross は GitHub Releases のビルド済みバイナリを導入する (cargo install よりも高速)
       - name: Install cross
-        uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+        uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2.91.0
         with:
           tool: cross@0.2.5
       - name: Build binary using cross
