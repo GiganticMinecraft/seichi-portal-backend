@@ -153,7 +153,7 @@ services:
       - seichi_portal
     restart: always
   debezium:
-    image: quay.io/debezium/server:3.8
+    image: quay.io/debezium/server:3.9
     ports:
       - "8080:8080"
     volumes:
