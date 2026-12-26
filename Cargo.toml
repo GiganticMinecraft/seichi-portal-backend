@@ -27,7 +27,7 @@ anyhow = "1.0.105"
 async-trait = "0.1.92"
 base64 = "0.23.1"
 sqlx = { version = "0.9.1", features = ["runtime-tokio", "tls-rustls-ring", "mysql", "macros", "chrono", "uuid", "migrate"] }
-tracing = "0.1.44"
+tracing = "0.1.45"
 mockall = "0.15.0"
 envy = "0.4.2"
 test-case = "3.4.1"
