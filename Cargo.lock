@@ -2846,9 +2846,9 @@ dependencies = [
 
 [[package]]
 name = "meilisearch-index-setting-macro"
-version = "0.33.1"
+version = "0.33.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e79eb72adcf635fc3eaf69eb092b7b5a45de956aa2d1681a3f98619d76e91c6b"
+checksum = "184a84389830fd16f15c889271fda7a601461266609495bc966c7f7e4f909fcb"
 dependencies = [
  "convert_case 0.8.0",
  "proc-macro2",
@@ -2859,9 +2859,9 @@ dependencies = [
 
 [[package]]
 name = "meilisearch-sdk"
-version = "0.33.1"
+version = "0.33.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d900e8da3e8b339e8d80ff5e1518373f53dbac0b1c28152edacc38059d54db79"
+checksum = "433ddf368cddc16749ef725f54ec21f68b22292c5bdc1404b1e3155cd1790e4d"
 dependencies = [
  "async-trait",
  "bytes",
